@@ -13,9 +13,9 @@ An intelligent web application for optimizing Waste-to-Energy (WtE) plant operat
 - **Dynamic Energy Calculation:** Calculates the Lower Heating Value (LHV) of the waste batch, providing a precise measure of its energy potential in MJ/kg.
 - **Weather-Aware Logic:** Automatically adjusts moisture content calculations based on real-time weather data (e.g., "Monsoon" vs. "Dry Season"), leading to more accurate energy yield predictions.
 - **Decision Support:** Provides clear, color-coded actions based on the final energy value:
-    - **✅ Direct Combustion:** For high-energy, low-moisture waste.
-    - **⚠️ Pre-Drying Required:** For energy-viable waste that is too wet for efficient combustion.
-    - **🚨 Reject / Biogas:** For low-energy or energy-negative waste that is unsuitable for incineration.
+    - **Direct Combustion:** For high-energy, low-moisture waste.
+    - **Pre-Drying Required:** For energy-viable waste that is too wet for efficient combustion.
+    - **Reject / Biogas:** For low-energy or energy-negative waste that is unsuitable for incineration.
 - **Operational Dashboard:** A user-friendly interface built with Streamlit, featuring:
     - Side-by-side comparison of raw and AI-annotated images.
     - Interactive charts showing waste composition.
